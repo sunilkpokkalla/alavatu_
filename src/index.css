@@ -1,0 +1,611 @@
+/* === Google Fonts === */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* === Design System Tokens === */
+:root {
+  -webkit-text-size-adjust: 100%;
+
+  /* Core Colors */
+  --cream: #f9f0ff;
+  --navy: #101722;
+  --breeze: #4541fe;
+  --lavender: #d9c6ff;
+  --white: white;
+  --black: black;
+  --neon: #fe0e83;
+  --neon-light: #ff66b0;
+  --neon-blue: #3ff5ff;
+  --green: #33c458;
+  --blue: #0073ff;
+  --mint: #0ac9c0;
+  --comet-blue: #37afe7;
+  --comet-light-blue: #ecf7ff;
+  --gray: #e6e6eb;
+  --lavender-dark: #73f;
+  --lavender-light: #ece4fe;
+
+  /* Semantic Colors */
+  --colors--primary-accent: var(--breeze);
+  --colors--secondary-accent: var(--neon);
+  --colors--tertiary-accent: var(--lavender);
+  --colors--navy: var(--navy);
+  --colors--cream: var(--cream);
+  --colors--white: var(--white);
+  --colors--black: var(--black);
+  --colors--gray: var(--gray);
+  --colors--text-primary: var(--navy);
+  --colors--text-alternate: var(--cream);
+  --colors--background: var(--cream);
+  --colors--tertiary-light: var(--lavender-light);
+  --colors--tertiary-dark: var(--lavender-dark);
+  --colors--neon-blue: var(--neon-blue);
+  --colors--green: var(--green);
+  --colors--blue: var(--blue);
+  --colors--mint: var(--mint);
+  --colors--comet-blue: var(--comet-blue);
+  --colors--comet-light-blue: var(--comet-light-blue);
+  --colors--medicaid-cev: #97fffa;
+  --colors--medicaid-cev-light-blue: #effffe;
+
+  /* Theme Colors */
+  --_themes---colors--background: var(--colors--tertiary-light);
+  --_themes---colors--text: var(--navy);
+  --_themes---colors--text-body-alt: white;
+  --_themes---colors--primary-accent: var(--colors--primary-accent);
+  --_themes---colors--secondary-accent: var(--colors--secondary-accent);
+  --_themes---colors--primary-hover: #0040dd;
+
+  /* Typography - Fonts */
+  --_typography---fonts--primary-font: Inter, sans-serif;
+
+  /* Typography - Headings */
+  --_typography---h1--font: var(--_typography---fonts--primary-font);
+  --_typography---h1--font-weight: 700;
+  --_typography---h1--line-height: 1;
+  --_typography---h1--letter-spacing: -.05em;
+  --_typography---h1--bottom-margin: .3em;
+
+  --_typography---h2--font: var(--_typography---fonts--primary-font);
+  --_typography---h2--font-weight: 700;
+  --_typography---h2--line-height: 1.1;
+  --_typography---h2--letter-spacing: -.05em;
+  --_typography---h2--bottom-margin: .3em;
+
+  --_typography---h3--font: var(--_typography---fonts--primary-font);
+  --_typography---h3--font-weight: 700;
+  --_typography---h3--line-height: 1.15;
+  --_typography---h3--letter-spacing: -.05em;
+  --_typography---h3--bottom-margin: .3em;
+
+  --_typography---h4--font: var(--_typography---fonts--primary-font);
+  --_typography---h4--font-weight: 700;
+  --_typography---h4--line-height: 1.2;
+  --_typography---h4--letter-spacing: 0em;
+  --_typography---h4--bottom-margin: 0em;
+
+  --_typography---h5--font: var(--_typography---fonts--primary-font);
+  --_typography---h5--font-weight: 700;
+  --_typography---h5--line-height: 1.3;
+  --_typography---h5--letter-spacing: 0em;
+  --_typography---h5--bottom-margin: .5em;
+
+  --_typography---h6--font: var(--_typography---fonts--primary-font);
+  --_typography---h6--font-weight: 700;
+  --_typography---h6--line-height: 1.4;
+  --_typography---h6--letter-spacing: 0em;
+  --_typography---h6--bottom-margin: .5em;
+
+  /* Typography - Paragraphs */
+  --_typography---paragraph-body--font: var(--_typography---fonts--primary-font);
+  --_typography---paragraph-body--font-weight: 400;
+  --_typography---paragraph-body--line-height: 1.3;
+  --_typography---paragraph-body--letter-spacing: 0em;
+  --_typography---paragraph-body--bottom-margin: 1em;
+
+  --_typography---paragraph-xl--font: var(--_typography---fonts--primary-font);
+  --_typography---paragraph-xl--font-weight: var(--_typography---paragraph-body--font-weight);
+  --_typography---paragraph-xl--line-height: var(--_typography---paragraph-body--line-height);
+  --_typography---paragraph-xl--letter-spacing: var(--_typography---paragraph-body--letter-spacing);
+  --_typography---paragraph-xl--bottom-margin: var(--_typography---paragraph-body--bottom-margin);
+
+  --_typography---paragraph-lg--font: var(--_typography---fonts--primary-font);
+  --_typography---paragraph-lg--font-weight: var(--_typography---paragraph-body--font-weight);
+  --_typography---paragraph-lg--line-height: var(--_typography---paragraph-body--line-height);
+  --_typography---paragraph-lg--letter-spacing: var(--_typography---paragraph-body--letter-spacing);
+  --_typography---paragraph-lg--bottom-margin: var(--_typography---paragraph-body--bottom-margin);
+
+  --_typography---paragraph-sm--font: var(--_typography---fonts--primary-font);
+  --_typography---paragraph-sm--font-weight: var(--_typography---paragraph-body--font-weight);
+  --_typography---paragraph-sm--line-height: var(--_typography---paragraph-body--line-height);
+  --_typography---paragraph-sm--letter-spacing: var(--_typography---paragraph-body--letter-spacing);
+  --_typography---paragraph-sm--bottom-margin: var(--_typography---paragraph-body--bottom-margin);
+
+  --_typography---paragraph-xs--font: var(--_typography---fonts--primary-font);
+  --_typography---paragraph-xs--font-weight: var(--_typography---paragraph-body--font-weight);
+  --_typography---paragraph-xs--line-height: var(--_typography---paragraph-body--line-height);
+  --_typography---paragraph-xs--letter-spacing: var(--_typography---paragraph-body--letter-spacing);
+  --_typography---paragraph-xs--bottom-margin: var(--_typography---paragraph-body--bottom-margin);
+
+  /* Typography - Eyebrow */
+  --_typography---eyebrow--font: var(--_typography---fonts--primary-font);
+  --_typography---eyebrow--font-weight: 700;
+  --_typography---eyebrow--line-height: 1.3;
+  --_typography---eyebrow--letter-spacing: -.05em;
+  --_typography---eyebrow--bottom-margin: .5em;
+
+  /* Component Tokens - Buttons */
+  --_components---button--font: Inter, sans-serif;
+  --_components---button--font-weight: 700;
+  --_components---button--font-size: 1rem;
+  --_components---button--letter-spacing: 0em;
+  --_components---button--line-height: 1.3em;
+  --_components---button--border-radius: .5rem;
+  --_components---button--horizontal-padding: 1em;
+  --_components---button--vertical-padding: .7em;
+
+  /* Component Tokens - Cards */
+  --_components---card--border-radius: 0px;
+
+  /* Component Tokens - Inputs */
+  --_components---input--font: Inter, sans-serif;
+  --_components---input--font-weight: 400;
+  --_components---input--font-size: 1rem;
+  --_components---input--letter-spacing: 0em;
+  --_components---input--line-height: 1.5em;
+  --_components---input--bottom-margin: 1rem;
+  --_components---input--border-radius: .5rem;
+  --_components---input-label--font: Inter, sans-serif;
+  --_components---input-label--font-weight: 500;
+  --_components---input-label--font-size: .9rem;
+  --_components---input-label--line-height: 1em;
+  --_components---input-label--letter-spacing: 0em;
+
+  /* Sizing Scale */
+  --_size---0rem: 0rem;
+  --_size---0-125rem: .125rem;
+  --_size---0-25rem: .25rem;
+  --_size---0-5rem: .5rem;
+  --_size---0-75rem: .75rem;
+  --_size---1rem: 1rem;
+  --_size---1-25rem: 1.25rem;
+  --_size---1-5rem: 1.5rem;
+  --_size---2rem: 2rem;
+  --_size---2-5rem: 2.5rem;
+  --_size---3rem: 3rem;
+  --_size---3-5rem: 3.5rem;
+  --_size---4rem: 4rem;
+  --_size---4-5rem: 4.5rem;
+  --_size---5rem: 5rem;
+  --_size---5-5rem: 5.5rem;
+  --_size---6rem: 6rem;
+  --_size---6-5rem: 6.5rem;
+  --_size---7rem: 7rem;
+  --_size---7-5rem: 7.5rem;
+  --_size---8rem: 8rem;
+  --_size---8-5rem: 8.5rem;
+  --_size---9rem: 9rem;
+  --_size---9-5rem: 9.5rem;
+  --_size---10rem: 10rem;
+  --_size---11rem: 11rem;
+  --_size---12rem: 12rem;
+
+  /* Layout */
+  --_layout---container--max-width: 87.5rem;
+  --_layout---grid--gap-main: 40px;
+  --_layout---grid--gap-md: 20px;
+  --_layout---grid--gap-sm: 8px;
+  --_layout---spacing--margin-xs: .5em;
+  --_layout---spacing--margin-sm: 1em;
+  --_layout---spacing--margin-md: 2em;
+  --_layout---spacing--margin-lg: 3em;
+
+  /* Responsive Font Sizes */
+  --_responsive---font-size--body: 1rem;
+  --_responsive---font-size--paragraph-xs: .75rem;
+  --_responsive---font-size--paragraph-sm: .875rem;
+  --_responsive---font-size--paragraph-lg: 1.25rem;
+  --_responsive---font-size--paragraph-xl: 1.5rem;
+  --_responsive---font-size--eyebrow: 1.5rem;
+  --_responsive---font-size--h6: 1rem;
+  --_responsive---font-size--h5: 1.5rem;
+  --_responsive---font-size--h4: 2rem;
+  --_responsive---font-size--h3: 2.75rem;
+  --_responsive---font-size--h2: 3.5rem;
+  --_responsive---font-size--h1: 4.75rem;
+  --_responsive---padding--section: var(--_size---6rem);
+  --_responsive---padding--card: 0px;
+
+  /* Shadows */
+  --shadow-1: 0px 1px 2px rgba(0, 0, 0, 0.06), 0px 0px 0px 1px rgba(0, 0, 0, 0.04);
+  --shadow-2: 0px 2px 8px rgba(0, 0, 0, 0.08), 0px 0px 0px 1px rgba(0, 0, 0, 0.03);
+  --shadow-3: 0px 4px 16px rgba(0, 0, 0, 0.08), 0px 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-4: 0px 8px 32px rgba(0, 0, 0, 0.10), 0px 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-float: 0px 12px 40px rgba(69, 65, 254, 0.12), 0px 4px 12px rgba(0, 0, 0, 0.06);
+
+  /* Blur */
+  --blur-sm: 8px;
+  --blur-md: 12px;
+  --blur-lg: 16px;
+  --blur-xl: 24px;
+
+  /* Animations */
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-gentle: cubic-bezier(0.25, 0.1, 0.25, 1);
+
+  /* Radii */
+  --radius-sm: .25rem;
+  --radius-md: .5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  color-scheme: light only;
+}
+
+/* === Global Reset === */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  tab-size: 4;
+  line-height: 1.5;
+  font-family: var(--_typography---fonts--primary-font);
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: var(--cream);
+  color: var(--navy);
+  font-family: Inter, sans-serif;
+  font-size: var(--_responsive---font-size--body);
+  line-height: var(--_typography---paragraph-body--line-height);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100dvh;
+  width: 100%;
+}
+
+img,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1 {
+  font-family: var(--_typography---h1--font);
+  font-weight: var(--_typography---h1--font-weight);
+  line-height: var(--_typography---h1--line-height);
+  letter-spacing: var(--_typography---h1--letter-spacing);
+  font-size: var(--_responsive---font-size--h1);
+}
+
+h2 {
+  font-family: var(--_typography---h2--font);
+  font-weight: var(--_typography---h2--font-weight);
+  line-height: var(--_typography---h2--line-height);
+  letter-spacing: var(--_typography---h2--letter-spacing);
+  font-size: var(--_responsive---font-size--h2);
+}
+
+h3 {
+  font-family: var(--_typography---h3--font);
+  font-weight: var(--_typography---h3--font-weight);
+  line-height: var(--_typography---h3--line-height);
+  letter-spacing: var(--_typography---h3--letter-spacing);
+  font-size: var(--_responsive---font-size--h3);
+}
+
+h4 {
+  font-family: var(--_typography---h4--font);
+  font-weight: var(--_typography---h4--font-weight);
+  line-height: var(--_typography---h4--line-height);
+  letter-spacing: var(--_typography---h4--letter-spacing);
+  font-size: var(--_responsive---font-size--h4);
+}
+
+h5 {
+  font-family: var(--_typography---h5--font);
+  font-weight: var(--_typography---h5--font-weight);
+  line-height: var(--_typography---h5--line-height);
+  letter-spacing: var(--_typography---h5--letter-spacing);
+  font-size: var(--_responsive---font-size--h5);
+}
+
+h6 {
+  font-family: var(--_typography---h6--font);
+  font-weight: var(--_typography---h6--font-weight);
+  line-height: var(--_typography---h6--line-height);
+  letter-spacing: var(--_typography---h6--letter-spacing);
+  font-size: var(--_responsive---font-size--h6);
+}
+
+/* === Keyframes === */
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes floatSlow {
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+}
+
+@keyframes floatGentle {
+
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+
+  50% {
+    transform: translateY(-8px) scale(1.02);
+  }
+}
+
+@keyframes breathe {
+
+  0%,
+  100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes gradientShift {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes pulseGlow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(69, 65, 254, 0.15);
+  }
+
+  50% {
+    box-shadow: 0 0 40px rgba(69, 65, 254, 0.25);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes waveFloat {
+
+  0%,
+  100% {
+    transform: translateY(0) translateX(0);
+  }
+
+  25% {
+    transform: translateY(-10px) translateX(5px);
+  }
+
+  50% {
+    transform: translateY(0) translateX(10px);
+  }
+
+  75% {
+    transform: translateY(10px) translateX(5px);
+  }
+}
+
+/* === Utility Classes === */
+.container {
+  width: 100%;
+  max-width: var(--_layout---container--max-width);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+}
+
+.container-narrow {
+  max-width: 48rem;
+}
+
+.section {
+  padding-block: var(--_responsive---padding--section);
+}
+
+.section-tight {
+  padding-block: var(--_size---3-5rem);
+}
+
+/* === Button Styles === */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5em;
+  padding: var(--_components---button--vertical-padding) var(--_components---button--horizontal-padding);
+  border-radius: var(--_components---button--border-radius);
+  font-family: var(--_components---button--font);
+  font-size: var(--_components---button--font-size);
+  font-weight: var(--_components---button--font-weight);
+  letter-spacing: var(--_components---button--letter-spacing);
+  line-height: var(--_components---button--line-height);
+  transition: all 0.3s var(--ease-gentle);
+  white-space: nowrap;
+  cursor: pointer;
+  position: relative;
+}
+
+.btn-primary {
+  background: var(--breeze);
+  color: var(--white);
+  box-shadow: 0 4px 14px rgba(69, 65, 254, 0.35);
+}
+
+.btn-primary:hover {
+  background: var(--_themes---colors--primary-hover);
+  box-shadow: 0 6px 20px rgba(69, 65, 254, 0.45);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: translateY(-2px);
+}
+
+.btn-secondary-dark {
+  background: transparent;
+  color: var(--navy);
+  border: 1px solid rgba(16, 23, 34, 0.2);
+}
+
+.btn-secondary-dark:hover {
+  background: rgba(16, 23, 34, 0.05);
+  border-color: var(--breeze);
+  color: var(--breeze);
+  transform: translateY(-2px);
+}
+
+/* === Card Styles === */
+.card {
+  background: var(--white);
+  border-radius: var(--_components---card--border-radius);
+  border: 1px solid rgba(16, 23, 34, 0.08);
+  box-shadow: var(--shadow-2);
+  overflow: hidden;
+  transition: all 0.4s var(--ease-gentle);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-float);
+  transform: translateY(-4px);
+}
+
+/* === Section heading === */
+.section-heading {
+  font-size: var(--_responsive---font-size--h2);
+  font-weight: var(--_typography---h2--font-weight);
+  color: var(--navy);
+  line-height: var(--_typography---h2--line-height);
+  letter-spacing: var(--_typography---h2--letter-spacing);
+  text-align: center;
+}
+
+.section-subheading {
+  font-size: var(--_responsive---font-size--paragraph-lg);
+  color: rgba(16, 23, 34, 0.6);
+  line-height: 1.6;
+  text-align: center;
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  :root {
+    --_responsive---font-size--h1: 3rem;
+    --_responsive---font-size--h2: 2.25rem;
+    --_responsive---font-size--h3: 1.75rem;
+    --_responsive---font-size--h4: 1.5rem;
+    --_responsive---padding--section: var(--_size---4rem);
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --_responsive---font-size--h1: 2.25rem;
+    --_responsive---font-size--h2: 1.75rem;
+    --_responsive---font-size--h3: 1.5rem;
+    --_responsive---padding--section: var(--_size---3rem);
+  }
+}
